@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Manufacturing+Consent&family=Orbitron:wght@400..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300..700&display=swap');
+
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: .3s;
+    font-family: "Quantico", sans-serif;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #1d1d1dad;
+    color: #f0f0f0;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: #f0f0f0;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+a, .nav-links {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    font-size: 21px;
+    background-color: #333;
+    padding-top: 10px;
+}
+
+a {
+    gap: 20px;
+}
+
+a:hover {
+    color: blue;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: white;
+    color: blue;
+}
+
+.cta-button-small {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button-small:hover {
+    background-color: white;
+    color: blue;
+}
+
+/* Seção Principal (Hero) */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #333;
+}
+
+.hero-content h1 {
+    font-size: 350%;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.hero-content p {
+    font-size: 150%;
+    margin-bottom: 30px;
+}
+
+.hero-content {
+    max-width: 25%;
+}
+
+.imgprin {
+    height: 60%;
+    width: 50%;
+    border-radius: 25px;
+    margin-left: 200px;
+}
+
+/* Seção de Benefícios */
+.benefits-section {
+    background-color: #262626;
+}
+
+.benefits-section h2 {
+    padding-bottom: 20px;
+}
+
+.benefits-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.benefit-card {
+    background-color: #333;
+    padding: 30px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+}
+
+.benefit-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Seção de Preços */
+.pricing-section {
+    background-color: #1a1a1a;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.pricing-card {
+    background-color: #262626;
+    padding: 40px 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.pricing-card:hover {
+    border-color: blue;
+}
+
+.pricing-card.featured {
+    background-color: #333;
+    border-color: blue;
+    transform: scale(1.05);
+}
+
+.pricing-card h3 {
+    color: lightblue;
+    margin-bottom: 10px;
+}
+
+.pricing-card .price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.pricing-card li {
+    margin: 10px 0;
+}
+
+/* Seção de Contato */
+.contact-section {
+    background-color: #262626;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #444;
+    background-color: #333;
+    color: #f0f0f0;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    cursor: pointer;
+    border: none;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .benefits-container, .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

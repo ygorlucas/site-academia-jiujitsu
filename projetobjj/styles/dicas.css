@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Manufacturing+Consent&family=Orbitron:wght@400..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300..700&display=swap');
+
+/* Estilos Gerais */
+* {
+    box-sizing: border-box;
+    transition: .3s;
+    font-family: "Quantico", sans-serif;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    color: #f0f0f0;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+a, .nav-links {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    font-size: 21px;
+}
+
+a:hover {
+    color: blue;
+}
+
+.blog-post-page {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.blog-post-page article {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.blog-post-page article h1 {
+    color: black;
+}
+
+.blog-post-page article p {
+    color: black;
+}
+
+.blog-post-page article .post-meta {
+    color: blue;
+}
+
+.post-meta {
+    font-size: 0.9rem;
+    color: blue;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.post-content {
+    line-height: 1.8;
+    text-align: left;
+}
+
+.post-content h3 {
+    text-align: left;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: blue;
+}
+
+.post-content ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.post-content li {
+    margin-bottom: 15px;
+}
+
+.post-content p {
+    margin-bottom: 15px;
+}
+
+.footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}

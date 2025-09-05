@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Manufacturing+Consent&family=Orbitron:wght@400..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Space+Grotesk:wght@300..700&display=swap');
+
+/* Estilos Gerais */
+* {
+    box-sizing: border-box;
+    transition: .3s;
+    font-family: "Quantico", sans-serif;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    color: #f0f0f0;
+}
+
+a, .nav-links {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    font-size: 21px;
+}
+
+a:hover {
+    color: blue;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.classes-section {
+    background-color: #262626;
+}
+
+.schedule-table-container {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f0f0f0;
+}
+
+table, th, td {
+    border: 1px solid #444;
+}
+
+thead {
+    background-color: white;
+    color: #1a1a1a;
+}
+
+.class-types-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 10%;
+}
+
+.class-type-card {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    width: 450px;
+    text-align: left;
+}
